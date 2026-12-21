@@ -1,0 +1,6 @@
+# Made-up example URLs for testing. None of these are real sites.
+https://www.python.org/downloads/
+http://192.168.0.10/login
+https://google.com@evil.example/
+http://paypa1-secure-login.example.top/verify
+http://bit.ly:8080/abc
